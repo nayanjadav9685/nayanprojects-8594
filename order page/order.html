@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Deep Bakery | Checkout</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header class="navbar">
+      <a href="home.html" class="logo">Deep <span>Bakery</span></a>
+
+      <nav>
+        <a href="home.html">Home</a>
+        <a href="home.html#menu">Products</a>
+        <a href="order.html" class="active">My Order</a>
+        <a href="home.html#contact">Contact</a>
+      </nav>
+
+      <a href="home.html" class="back">← Continue Shopping</a>
+    </header>
+
+    <section class="hero">
+      <p>DEEP BAKERY / CHECKOUT</p>
+      <h1>Your Order, <span>Your Happiness.</span></h1>
+      <p>Freshly baked happiness is just one step away.</p>
+    </section>
+
+    <main class="container">
+      <section class="products">
+        <h2>Order Summary</h2>
+        <p class="sub">Review your selected bakery products.</p>
+
+        <div id="cartItems"></div>
+
+        <div class="total">
+          <span>Total Amount</span>
+          <strong id="grandTotal">₹0</strong>
+        </div>
+      </section>
+
+      <section class="details">
+        <h2>Customer Details</h2>
+        <p class="sub">Enter your delivery information.</p>
+
+        <form id="checkoutForm">
+          <label>Full Name</label>
+          <input
+            type="text"
+            id="customerName"
+            placeholder="Enter your full name"
+          />
+          <small id="nameError"></small>
+
+          <label>Mobile Number</label>
+          <input
+            type="text"
+            id="mobile"
+            maxlength="10"
+            placeholder="10 digit mobile number"
+          />
+          <small id="mobileError"></small>
+
+          <label>Email Address (Optional)</label>
+          <input type="email" id="email" placeholder="example@gmail.com" />
+
+          <label>Delivery Address</label>
+          <textarea
+            id="address"
+            rows="4"
+            placeholder="Enter complete address"
+          ></textarea>
+          <small id="addressError"></small>
+
+          <label>Delivery Instructions (Optional)</label>
+          <textarea
+            id="instructions"
+            rows="2"
+            placeholder="Any special instructions?"
+          ></textarea>
+
+          <label>Payment Method</label>
+          <select id="payment">
+            <option value="Cash on Delivery">Cash on Delivery</option>
+            <option value="Pay at Store">Pay at Store</option>
+            <option value="UPI">UPI</option>
+          </select>
+
+          <p id="formMessage"></p>
+
+          <button type="submit" id="placeOrder">Place Order →</button>
+        </form>
+      </section>
+    </main>
+
+    <section id="successBox" class="success-box" hidden>
+      <div class="success-icon">✓</div>
+      <h2>Order Placed Successfully!</h2>
+      <p>Thank you for choosing Deep Bakery.</p>
+      <p id="orderNumber"></p>
+      <button onclick="window.location.href = 'home.html'">Back to Home</button>
+    </section>
+
+    <footer>
+      <h3>Deep Bakery</h3>
+      <p>Freshly Baked, Made With Love.</p>
+      <small>© 2026 Deep Bakery. All Rights Reserved.</small>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
