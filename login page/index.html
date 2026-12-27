@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Deep Bakery | Welcome</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="page">
+    <section class="auth-card">
+      <div class="brand">
+        <span class="brand-icon">♨</span>
+        <p class="eyebrow">FRESHLY BAKED, MADE WITH LOVE</p>
+        <h1>Deep <em>Bakery</em></h1>
+        <p class="tagline">A little sweetness in every moment.</p>
+      </div>
+
+      <div class="form-heading">
+        <h2 id="formTitle">Welcome Back</h2>
+        <p id="formSubtitle">Login to continue to your account</p>
+      </div>
+
+      <form id="authForm" novalidate>
+        <div class="field">
+          <label for="username">Username</label>
+          <input id="username" name="username" type="text" placeholder="e.g. deep_bakery"
+                 autocomplete="username" maxlength="24">
+          <small class="error" id="usernameError"></small>
+        </div>
+
+        <div class="field">
+          <label for="password">Password</label>
+          <div class="password-wrap">
+            <input id="password" name="password" type="password" placeholder="Enter your password"
+                   autocomplete="current-password">
+            <button class="eye" type="button" data-target="password" aria-label="Show password">◉</button>
+          </div>
+          <small class="error" id="passwordError"></small>
+          <div class="password-hint" id="passwordHint">
+            8+ characters · uppercase · lowercase · number · special character
+          </div>
+        </div>
+
+        <div class="field" id="confirmGroup" hidden>
+          <label for="confirmPassword">Confirm Password</label>
+          <div class="password-wrap">
+            <input id="confirmPassword" name="confirmPassword" type="password"
+                   placeholder="Re-enter your password" autocomplete="new-password">
+            <button class="eye" type="button" data-target="confirmPassword" aria-label="Show confirm password">◉</button>
+          </div>
+          <small class="error" id="confirmError"></small>
+        </div>
+
+        <p class="status" id="statusMessage" role="status" aria-live="polite"></p>
+        <button class="submit-btn" id="submitBtn" type="submit">Login</button>
+      </form>
+
+      <p class="switch-text" id="switchText">
+        New to Deep Bakery? <button type="button" id="switchBtn">Create Account</button>
+      </p>
+      <p class="footer-note">BAKED WITH CARE • SERVED WITH A SMILE</p>
+    </section>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
